@@ -1,0 +1,55 @@
+# ======================
+# Virtual Environments
+# ======================
+venv_production/
+venv/
+env/
+
+# ======================
+# Python cache
+# ======================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ======================
+# Jupyter
+# ======================
+.ipynb_checkpoints/
+
+# ======================
+# Data & local assets
+# ======================
+data/
+my_test_images/
+runs/
+outputs/
+logs/
+
+# ======================
+# Training outputs
+# ======================
+runs/
+outputs/
+logs/
+
+# ======================
+# Model weights
+# ======================
+*.pt
+*.onnx
+*.engine
+
+# ======================
+# IDE / OS
+# ======================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ======================
+# Misc
+# ======================
+*.log

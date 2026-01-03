@@ -1,0 +1,49 @@
+# ============================================================================
+# Production Plant Disease Detection - Requirements (CUDA 13.0)
+# ============================================================================
+
+# PyTorch with CUDA 12.1 (compatible with CUDA 13.0)
+--index-url https://download.pytorch.org/whl/cu121
+torch>=2.5.0
+torchvision>=0.20.0
+torchaudio>=2.5.0
+
+# YOLOv8 for object detection
+ultralytics>=8.3.0
+
+# Transformers (for DETR if needed later)
+transformers>=4.46.0
+
+# Scientific computing with NumPy 2.x
+numpy>=2.0.0,<2.3.0
+
+# Computer vision
+opencv-python>=4.10.0
+pillow>=11.0.0
+imageio>=2.36.0
+
+# Data augmentation
+albumentations>=1.4.20
+
+# Data processing
+pandas>=2.2.0
+scipy>=1.14.0
+
+# Visualization
+matplotlib>=3.9.0
+seaborn>=0.13.0
+plotly>=5.24.0              
+
+# Machine learning
+scikit-learn>=1.5.0
+
+# Dataset management
+kaggle>=1.6.0
+gdown>=5.2.0
+
+# Utilities
+tqdm>=4.67.0
+pyyaml>=6.0.2
+
+# Experiment tracking
+tensorboard>=2.18.0
